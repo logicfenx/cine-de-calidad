@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/cine-de-calidad",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a cine-de-calidad",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/cine-de-calidad.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://sitiosweb.lat/cine-de-calidad/"
+    },
+    "homepage": "https://sitiosweb.lat/cine-de-calidad/"
+}
